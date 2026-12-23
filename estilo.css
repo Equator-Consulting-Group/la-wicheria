@@ -1,4 +1,4 @@
-@font-face{font-family:'Sofia Sans XC';src:url(assets/sofia-sans-extra-condensed-black.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'League Gothic';src:url(assets/league-gothic.woff2) format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:Bricolage;src:url(assets/bricolage-grotesque.woff2) format('woff2');font-weight:200 800;font-display:swap}
 @font-face{font-family:Hanken;src:url(assets/hanken-grotesk.woff2) format('woff2');font-weight:100 900;font-display:swap}
 :root{--paper:#f9f6ee;--milk:#fffcf6;--ink:#211d19;--red:#c82e1d;--deep:#a41c10;--yellow:#ffcb3d;--gray:#695a50;--line:#dfd3bf;--ease:cubic-bezier(.22,.61,.36,1);--gap:clamp(24px,5.72vw,104px);--head:Bricolage,Arial,sans-serif;color-scheme:light}
@@ -470,7 +470,7 @@ footer .bottom{border-color:#d4bfa055}
 :root{--paper:#f5f0e7;--milk:#fbf6ed;--ink:#1c1c1a;--red:#c95346;--deep:#a5352b;--yellow:#efbb45;--line:#dacbb8;--head:Georgia,serif}
 .brand{gap:10px;color:#211d1b}
 .brand img{width:57px;height:57px;object-fit:cover;border-radius:50%;display:block}
-.brand span{font-family:'Sofia Sans XC',Impact,'Arial Narrow',sans-serif;font-weight:400;font-size:1.72rem;letter-spacing:.005em;text-transform:uppercase;line-height:1}
+.brand span{font-family:'League Gothic',Impact,'Arial Narrow',sans-serif;font-weight:400;font-size:1.72rem;letter-spacing:.005em;text-transform:uppercase;line-height:1}
 .brand small{font-family:Hanken,sans-serif;font-size:.31em;letter-spacing:.29em;color:var(--red);margin-top:6px}
 h1{font-weight:400;letter-spacing:-.055em}h1 em{font-style:italic;color:var(--red)}
 .photo{overflow:hidden}.slides img{transition:opacity .7s ease,transform 1s cubic-bezier(.2,.7,.2,1)}.photo:hover .slides img.active{transform:scale(1.035)}
@@ -498,14 +498,14 @@ h1{font-weight:400;letter-spacing:-.055em}h1 em{font-style:italic;color:var(--re
 #quote-new{border:1px solid #ead9bd}#quote-new .q-head{background:#f2e5cb}#quote-new .q-packs span,#quote-new .q-choices label{border-radius:12px;cursor:pointer}#quote-new .q-packs input:checked+span{box-shadow:0 0 0 2px #b9422d inset}#quote-new .q-choices label:focus-within{outline:3px solid #2884bd;outline-offset:3px}#quote-new .q-details input,#quote-new .q-details select{border-radius:9px}#quote-new .q-result-actions .btn{min-height:52px}#quote-new .q-result-actions{padding-bottom:10px}
 
 /* Borrador de marca · dirección basada en el sello y las fotos entregadas */
-:root{--paper:#f4ecdc;--milk:#fbf3e5;--ink:#241916;--red:#a72d26;--deep:#84231e;--yellow:#f2c449;--line:#d5bfa5;--gray:#625348;--head:'Sofia Sans XC',Impact,'Arial Narrow',Hanken,sans-serif}
+:root{--paper:#f4ecdc;--milk:#fbf3e5;--ink:#241916;--red:#a72d26;--deep:#84231e;--yellow:#f2c449;--line:#d5bfa5;--gray:#625348;--head:'League Gothic',Impact,'Arial Narrow',Hanken,sans-serif}
 body{background:var(--paper)}
 h1,h2{font-family:var(--head);font-weight:400;letter-spacing:.012em;line-height:1.03}
 h1{font-size:clamp(4.1rem,7.25vw,8rem);letter-spacing:.006em;line-height:.99;text-wrap:balance}
 h1 em{font-style:normal;transform:none;color:var(--red)}
 h2{font-size:clamp(2.7rem,5vw,5.2rem);letter-spacing:.008em}
 h3{font-family:Bricolage,sans-serif;letter-spacing:-.025em}
-.brand span{font-family:'Sofia Sans XC',Impact,'Arial Narrow',sans-serif;letter-spacing:.015em}
+.brand span{font-family:'League Gothic',Impact,'Arial Narrow',sans-serif;letter-spacing:.015em}
 .brand img,.footer-brand img{clip-path:circle(39.6% at 50% 50%);border-radius:0;background:var(--milk)}
 nav{gap:clamp(14px,1.6vw,27px)}
 nav a{font-size:1.035rem;font-weight:800;color:var(--ink);letter-spacing:.005em}
@@ -560,7 +560,7 @@ footer{background:#2a1b17;color:var(--milk);padding-block:clamp(60px,7vw,110px) 
 .footer-links a:hover,.footer-links button:hover{color:var(--yellow);transform:translateX(4px);text-decoration:none}
 .footer-bottom{border-top:1px solid #f4ecdc55;padding-top:23px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.9rem}
 .footer-bottom a{color:var(--yellow);font-weight:900;letter-spacing:.08em}
-.footer-brand{display:flex;align-items:center;gap:8px;font:400 1.7rem 'Sofia Sans XC',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.03em}
+.footer-brand{display:flex;align-items:center;gap:8px;font:400 1.7rem 'League Gothic',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;letter-spacing:.03em}
 .footer-brand img{width:56px;height:56px;object-fit:cover;background:var(--milk)}
 .footer-brand small{display:block;font:700 .65rem Hanken,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--yellow)}
 dialog{background:var(--milk);border:1px solid var(--line);box-shadow:0 30px 90px #160c0a55}
@@ -672,7 +672,7 @@ dialog::backdrop{background:#1d100dc4}
 .access span{white-space:nowrap}
 .footer-brand img{background:var(--milk);border-radius:50%;padding:5px;width:70px;height:70px}
 
-/* Nombre con las letras de su logo (vectorizadas) y títulos en Sofia Sans Extra Condensed Black */
+/* Nombre con las letras de su logo (vectorizadas) y títulos en League Gothic */
 .brand span{line-height:1}
 .brand .marca{display:block;width:clamp(118px,10vw,150px);aspect-ratio:1558/318;height:auto;color:var(--ink)}
 .brand small{margin-top:5px}
@@ -689,3 +689,16 @@ dialog::backdrop{background:#1d100dc4}
 @media(max-width:740px){.storygrid{grid-template-columns:1fr}.storygrid>a{grid-column:1}}
 .experience-grid span{font:700 .78rem/1.3 Hanken,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 #quote-estimate{font:400 clamp(1.6rem,3vw,2.2rem)/1.1 var(--head);letter-spacing:.01em}
+
+/* Letra del logo: League Gothic con el borde de tinta del sello (análisis 23 dic 2026) */
+:root{--head:'League Gothic',Impact,'Arial Narrow',sans-serif}
+h1,h2,.history-copy h2,.storygrid p,.experience-grid p,.menu #flavors button,#flavors button,summary,.timeline time,.footer-intro h2,.insta-head h2,#quote-estimate,.q-packs b{font-family:var(--head);font-weight:400;text-transform:uppercase;letter-spacing:.012em}
+h1,h2,.storygrid p,.experience-grid p,.footer-intro h2{filter:url(#tinta);-webkit-text-stroke:.012em currentColor}
+#flavors button,summary,.timeline time,#quote-estimate{filter:url(#tinta-s)}
+h1{line-height:.92}
+h2{line-height:.95}
+.insta-head h2{text-transform:none}
+#flavors button,.menu #flavors button,summary{filter:none}
+.storygrid p,.experience-grid p,.insta-head h2{filter:url(#tinta-s)}
+@media(max-width:980px){h1,h2,.footer-intro h2{filter:url(#tinta-s);-webkit-text-stroke:.008em currentColor}}
+@media(max-width:520px){h2,.storygrid p,.experience-grid p{filter:none}}
